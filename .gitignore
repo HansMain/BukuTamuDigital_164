@@ -1,0 +1,52 @@
+# Environment & Secret Files
+.env
+.env.*
+*.env
+!.env.example
+secrets.properties
+apikey.properties
+keystore.properties
+signing.properties
+google-services.json
+firebase-*.json
+*service-account*.json
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Local configuration (contains machine-specific SDK path)
+local.properties
+
+# Gradle & Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.hprof
+
+# IDE & Editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.navigation/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
